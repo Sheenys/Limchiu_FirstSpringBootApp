@@ -1,0 +1,3 @@
+com\example\firstspringbootapp\controller\HelloSpringBoot.class
+com\example\firstspringbootapp\controller\AppErrorController.class
+com\example\firstspringbootapp\controller\ErrorController.class
